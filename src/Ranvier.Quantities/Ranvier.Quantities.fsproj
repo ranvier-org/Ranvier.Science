@@ -19,6 +19,7 @@
 
     <ItemGroup>
         <ProjectReference Include="..\Ranvier.Numerics\Ranvier.Numerics.fsproj" />
+        <PackageReference Include="Ranvier$(RanvierPackageSuffix)" Version="0.2.5" />
     </ItemGroup>
 
 </Project>
