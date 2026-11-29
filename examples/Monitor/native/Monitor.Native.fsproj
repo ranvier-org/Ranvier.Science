@@ -19,7 +19,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Ranvier$(RanvierPackageSuffix)" Version="0.2.1" />
+        <PackageReference Include="Ranvier$(RanvierPackageSuffix)" Version="0.2.5" />
         <PackageReference Include="Ranvier.View$(RanvierPackageSuffix)" Version="0.4.0" />
         <PackageReference Include="Ranvier.View.Dom$(RanvierPackageSuffix)" Version="0.4.0" />
         <PackageReference Include="Ranvier.View.WebCore.Sdl$(RanvierPackageSuffix)" Version="0.2.3" />

@@ -286,7 +286,7 @@ module Quantity =
         : Quantity<'u> =
         model.Check id
         let result = createMemo (fun _ -> compute ())
-        let value = createMemo (fun _ -> Uncertain.value result.Value)
+        let value = Memo.map Uncertain.value result
         let removed = ref false
         let readResult = Removal.read removed id result
 

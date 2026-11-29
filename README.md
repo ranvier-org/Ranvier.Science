@@ -38,6 +38,8 @@ dotnet add package Ranvier.Statistics --version 0.2.1
 `Ranvier.Numerics` 0.2.1 (and each `.Traced` twin depends on the `.Traced` twin of its dependency). Each package carries its F# sources under `fable/`, which the Fickl compiler builds to
 JavaScript.
 
+Building `Ranvier.Quantities` from this checkout requires `Ranvier` 0.2.5 or later for the measured-value projection.
+
 [The guide](https://github.com/ranvier-org/Ranvier.Science/blob/main/docs/GUIDE.md) walks through the tasks a
 scientist brings, each snippet the text of a test that runs on both targets. [The accuracy
 record](https://github.com/ranvier-org/Ranvier.Science/blob/main/docs/measurements/accuracy.md) lists each approximating
