@@ -134,6 +134,13 @@ jobs:
           path: packages
           run-id: ${{ needs.resolve.outputs.run }}
           github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v8
+        with:
+          name: release-runner
+          path: runner
+          run-id: ${{ needs.resolve.outputs.run }}
+          github-token: ${{ github.token }}
+      - run: install -m 0755 runner/build runner/Repository.Build
       - name: Authenticate to NuGet with trusted publishing
         uses: NuGet/login@v1
         id: login
@@ -144,10 +151,4 @@ jobs:
       - name: Publish in dependency order
         env:
           NUGET_API_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}
-        run: |
-          set -euo pipefail
-          for id in Ranvier.Numerics Ranvier.Numerics.Traced Ranvier.Quantities Ranvier.Quantities.Traced Ranvier.Statistics Ranvier.Statistics.Traced; do
-            for package in packages/"$id".[0-9]*.nupkg; do
-              dotnet nuget push "$package" --source https://api.nuget.org/v3/index.json --api-key "$NUGET_API_KEY" --skip-duplicate
-            done
-          done
+        run: ./runner/Repository.Build publish-artifacts

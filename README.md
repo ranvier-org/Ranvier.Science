@@ -63,23 +63,20 @@ from 0.1.0", lists the changes to the public interface since 0.1.0, the breaking
 
 ## Tests
 
-Both commands run from the repository root.
+Run these commands from the repository root. The JavaScript suite compiles the same test files
+with Fickl and runs them with Mocha.
 
-.NET:
+```sh
+./build.sh test-dotnet
+./build.sh test-js
+```
 
-```
-dotnet run -c Release --project tests/Ranvier.Science.Tests
-```
+Run `./build.sh test` for both suites in the traced and untraced configurations, plus the guide
+snippet check. On Windows, `build.cmd` accepts the same arguments.
 
-JavaScript (Fickl compiles the same test files, then mocha runs them). On a fresh checkout, restore the local tools
-and the Node packages first:
-
-```
-dotnet tool restore
-npm install
-dotnet fickl tests/Ranvier.Science.Tests.Fable -e .fs.js -o dist/tests -c Release
-npx mocha dist/tests/Main.fs.js
-```
+Print independently calculated numerical fixtures with `./build.sh reference <section>`.
+For example, `./build.sh reference zeta` writes the F# literals to standard output.
+List the available sections with `./build.sh reference --help`.
 
 `examples/Monitor/model/Recorded.fs` holds one recorded stream of 1,000 doubles. Both targets fold the same
 doubles, and `CrossTargetTests.fs` pins the moments (exact equality) and the confidence-sequence bounds (relative
@@ -99,16 +96,15 @@ nodes.
 - `examples/Monitor/web`: the head that Fickl compiles to JavaScript, and the script that drives it in headless Chrome.
 
 The commands below run from the repository root. The scripted runs hide the window and run Chrome headless; a run
-without a script name (`dotnet run -c Release --project examples/Monitor/native`) opens a visible window, and no run of
-that kind or of the `dev` host is recorded in this repository.
+without a script name (`./build.sh monitor native`) opens a visible window, and no run of
+that kind or of the hot reload host (`./build.sh monitor dev`) is recorded in this repository.
 
-1. .NET suite: `dotnet run -c Release --project tests/Ranvier.Science.Tests`
-2. JavaScript suite: `dotnet fickl tests/Ranvier.Science.Tests.Fable -e .fs.js -o dist/tests -c Release`, then
-   `npx mocha dist/tests/Main.fs.js`
-3. Native scripted run: `dotnet run -c Release --project examples/Monitor/native -- --script <name>`
-4. Browser build: `dotnet fickl examples/Monitor/web -e .fs.js -o examples/Monitor/web/dist -c Release`. The first
+1. .NET suite: `./build.sh test-dotnet`
+2. JavaScript suite: `./build.sh test-js`
+3. Native scripted run: `./build.sh monitor native <name>`
+4. Browser build: `./build.sh monitor build-web`. The first
    build took 1299 s (*measured here*, `docs/PROBES.md`, section B); a build with nothing changed took 0.7 s.
-5. Browser scripted run: `node examples/Monitor/web/run.mjs <name>`
+5. Browser scripted run: `./build.sh monitor web <name>`
 
 The scripts, each ending with the line `script done 0` on success (1 when a check fails, 2 for an unknown name):
 
@@ -149,15 +145,15 @@ and the findings report, [`docs/FINDINGS.md`](https://github.com/ranvier-org/Ran
 
 Run from the repository root, in Release.
 
-- `dotnet run -c Release --project bench/Ranvier.Science.Benchmarks -- --check`: confirms that the four node-cost
+- `./build.sh benchmark check`: confirms that the four node-cost
   bodies give equal results over ten inputs on each of five paths. It times nothing.
-- `dotnet run -c Release --project bench/Ranvier.Science.Benchmarks -- --filter "*NodeCost*"`: times the cost of a
+- `./build.sh benchmark run --filter "*NodeCost*"`: times the cost of a
   node against the same work done directly. Add `--body <name>` to run one body only.
-- `dotnet run -c Release --project bench/Ranvier.Science.Benchmarks -- --filter "*Aggregates*"`: times maintained
+- `./build.sh benchmark run --filter "*Aggregates*"`: times maintained
   aggregates against re-folding.
-- `dotnet run -c Release --project bench/Ranvier.Science.Benchmarks -- --filter "*KeyScaling*"`: times how an
+- `./build.sh benchmark run --filter "*KeyScaling*"`: times how an
   aggregate's update cost changes with the number of keys.
-- `dotnet run -c Release --project bench/Ranvier.Science.Benchmarks -- --drift`: measures how far a maintained
+- `./build.sh benchmark drift`: measures how far a maintained
   aggregate drifts from a fresh fold, in ulps, under the standard and fast float policies.
 
 ## Records

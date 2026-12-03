@@ -27,12 +27,20 @@ are not committed: against mpmath 1.3.0 for `Continuous`, which spec section 5.2
 and against exact fractions and 50-digit decimal sums for `Discrete`. The doc comments say so and give no figure from those
 scans as a bound; this record cites them as the doc comments do (*from documentation*), not as a re-run.
 
-Commands for the reference scripts, all run as `python -I tests/reference/special.py <section>` with Python 3.14's standard
+The original measurements used `python -I tests/reference/special.py <section>` with Python 3.14's standard
 library only: sections `gamma`, `erf`, `incgamma`, `incbeta`, `normal`, `lognormal`, `zeta`, `weibull`, `dist-gamma`,
 `dist-chi-squared`, `dist-beta`, `dist-student-t`, `dist-fisher-f`, `dist-regimes`, `dist-edges`, `discrete`, `intervals`,
 `parametric`, `counts`, `ranks`, `regression`, `correlation`, `resampling`, `numerics` (*from documentation*: the script's
 `SECTIONS` table, `tests/reference/special.py`). Each section prints the F# literals that its test file holds, computed in
 decimal arithmetic or exact fractions from the exact value of each double input.
+
+To reproduce a table, run `./build.sh reference <section>` from the repository root.
+For example, `./build.sh reference gamma` prints the gamma fixtures. The historical
+`special.py <section>` references below identify the same sections. The standalone normal
+quantile is available as `./build.sh reference normal-quantile`.
+The [original generator and derivations][original-reference] document the historical measurements.
+
+[original-reference]: https://github.com/ranvier-org/Ranvier.Science/blob/61a489a42b4f08afb280420c1d5aa0fa873cce93/tests/reference/special.py
 
 ## Search
 

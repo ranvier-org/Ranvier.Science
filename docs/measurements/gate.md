@@ -4,14 +4,16 @@ This is the one gate record: each plan's last task appends a dated row, and no o
 figure is *measured here*, once, from a warm state (an up-to-date tree, the packages restored, the tools run before), by
 the commands below, run from the repository root.
 
-The gate:
+Run `./build.sh ci` for the current gate or `./build.sh docs` to check the guide snippets.
+
+The original measurements used these commands.
 
 1. `dotnet build -c Release`
 2. `dotnet run -c Release --project tests/Ranvier.Science.Tests`
 3. `dotnet fickl tests/Ranvier.Science.Tests.Fable -e .fs.js -o dist/tests -c Release`
 4. `npx mocha dist/tests/Main.fs.js`
 5. `python -I tests/guide-snippets.py`, which checks that every snippet of `docs/GUIDE.md` equals its test (added after the
-   final review; CI runs it as the step "Guide snippets", with `python3`)
+   final review)
 
 | Date | Plan | Build | .NET suite | Fable compile | Mocha |
 |---|---|---|---|---|---|

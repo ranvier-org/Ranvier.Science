@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>Repository.Build</AssemblyName>
+    <TargetFramework>net10.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <OtherFlags>$(OtherFlags) --reflectionfree</OtherFlags>
+    <TrimmerSingleWarn>false</TrimmerSingleWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Guide.fs" />
+    <Compile Include="NormalQuantile.fs" />
+    <Compile Include="NumericsReference.fs" />
+    <Compile Include="ZetaReference.fs" />
+    <Compile Include="ResamplingReference.fs" />
+    <Compile Include="DecimalReference.fs" />
+    <Compile Include="ErfReference.fs" />
+    <Compile Include="GammaReference.fs" />
+    <Compile Include="DistributionTables.fs" />
+    <Compile Include="NormalReference.fs" />
+    <Compile Include="IncompleteReference.fs" />
+    <Compile Include="ContinuousReference.fs" />
+    <Compile Include="ContinuousTables.fs" />
+    <Compile Include="ExactFraction.fs" />
+    <Compile Include="InferenceReference.fs" />
+    <Compile Include="RegressionReference.fs" />
+    <Compile Include="DiscreteReference.fs" />
+    <Compile Include="RanksReference.fs" />
+    <Compile Include="Reference.fs" />
+    <Compile Include="Release.fs" />
+    <Compile Include="Program.fs" />
+    <PackageReference Include="Ranvier.Build" Version="0.2.2" />
+    <PackageReference Include="Ranvier.Build.Recipes" Version="0.2.2" />
+    <PackageReference Include="Ranvier.Build.Tui" Version="0.2.2" />
+  </ItemGroup>
+</Project>
