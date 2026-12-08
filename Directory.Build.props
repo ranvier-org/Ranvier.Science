@@ -4,9 +4,9 @@
         <LangVersion>latest</LangVersion>
         <!-- src/Directory.Build.props turns packing on for the three libraries. -->
         <IsPackable>false</IsPackable>
-        <RepositoryUrl>https://github.com/ranvier-org/Ranvier.Science</RepositoryUrl>
+        <RepositoryUrl>https://github.com/ranvier-org/Ranvier.Science.NET</RepositoryUrl>
         <RepositoryType>git</RepositoryType>
-        <PackageProjectUrl>https://github.com/ranvier-org/Ranvier.Science</PackageProjectUrl>
+        <PackageProjectUrl>https://github.com/ranvier-org/Ranvier.Science.NET</PackageProjectUrl>
         <PackageLicenseExpression>MIT</PackageLicenseExpression>
         <Authors>shayanhabibi</Authors>
         <Copyright>Copyright (c) 2026 Shayan Habibi</Copyright>

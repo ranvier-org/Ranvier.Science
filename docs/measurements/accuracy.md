@@ -40,7 +40,7 @@ For example, `./build.sh reference gamma` prints the gamma fixtures. The histori
 quantile is available as `./build.sh reference normal-quantile`.
 The [original generator and derivations][original-reference] document the historical measurements.
 
-[original-reference]: https://github.com/ranvier-org/Ranvier.Science/blob/61a489a42b4f08afb280420c1d5aa0fa873cce93/tests/reference/special.py
+[original-reference]: https://github.com/ranvier-org/Ranvier.Science.NET/blob/61a489a42b4f08afb280420c1d5aa0fa873cce93/tests/reference/special.py
 
 ## Search
 
