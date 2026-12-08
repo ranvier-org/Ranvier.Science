@@ -40,14 +40,14 @@ JavaScript.
 
 Building `Ranvier.Quantities` from this checkout requires `Ranvier` 0.2.5 or later for the measured-value projection.
 
-[The guide](https://github.com/ranvier-org/Ranvier.Science/blob/main/docs/GUIDE.md) walks through the tasks a
+[The guide](https://github.com/ranvier-org/Ranvier.Science.NET/blob/main/docs/GUIDE.md) walks through the tasks a
 scientist brings, each snippet the text of a test that runs on both targets. [The accuracy
-record](https://github.com/ranvier-org/Ranvier.Science/blob/main/docs/measurements/accuracy.md) lists each approximating
+record](https://github.com/ranvier-org/Ranvier.Science.NET/blob/main/docs/measurements/accuracy.md) lists each approximating
 kernel with the bound its tests pin, the reference that bound is checked against, the rows pinned at one case only and
 the known limits.
 
 Section 3 of
-[the findings](https://github.com/ranvier-org/Ranvier.Science/blob/main/docs/FINDINGS.md#changes-from-010), "Changes
+[the findings](https://github.com/ranvier-org/Ranvier.Science.NET/blob/main/docs/FINDINGS.md#changes-from-010), "Changes
 from 0.1.0", lists the changes to the public interface since 0.1.0, the breaking ones first.
 
 ## What it holds
@@ -119,14 +119,14 @@ The scripts, each ending with the line `script done 0` on success (1 when a chec
 
 Records of the page:
 
-- [`docs/measurements/monitor.md`](https://github.com/ranvier-org/Ranvier.Science/blob/main/docs/measurements/monitor.md): the `frames` figures on both targets, and the `table`
+- [`docs/measurements/monitor.md`](https://github.com/ranvier-org/Ranvier.Science.NET/blob/main/docs/measurements/monitor.md): the `frames` figures on both targets, and the `table`
   and `counts` outputs.
-- [`docs/pictures/monitor-native.png`](https://github.com/ranvier-org/Ranvier.Science/raw/main/docs/pictures/monitor-native.png): the page in the native window, written by
+- [`docs/pictures/monitor-native.png`](https://github.com/ranvier-org/Ranvier.Science.NET/raw/main/docs/pictures/monitor-native.png): the page in the native window, written by
   `dotnet run -c Release --project examples/Monitor/native -- --script picture` and copied from
   `examples/Monitor/out/monitor.png`, at commit `709b5dd`.
-- [`docs/pictures/monitor-browser.png`](https://github.com/ranvier-org/Ranvier.Science/raw/main/docs/pictures/monitor-browser.png): the page in headless Chrome, written by
+- [`docs/pictures/monitor-browser.png`](https://github.com/ranvier-org/Ranvier.Science.NET/raw/main/docs/pictures/monitor-browser.png): the page in headless Chrome, written by
   `node examples/Monitor/web/run.mjs picture --picture docs/pictures/monitor-browser.png`, at commit `709b5dd`.
-- [`docs/PROBES.md`](https://github.com/ranvier-org/Ranvier.Science/blob/main/docs/PROBES.md): section B (the heads, packages and build), the workarounds the page needed, and
+- [`docs/PROBES.md`](https://github.com/ranvier-org/Ranvier.Science.NET/blob/main/docs/PROBES.md): section B (the heads, packages and build), the workarounds the page needed, and
   hot reload.
 
 Both pictures show the page in the state the `table` script leaves, two channels on the recorded stream, and not the
@@ -138,8 +138,8 @@ default page of four channels.
 quantities, Atmospheric Drag Decay and Attitude Dynamics, counted and compared against their originals. It was removed
 from the repository on 2026-11-20 at the owner's request, and the history was rewritten without it before the repository
 was made public. Its sources and the `--tracked` scripted mode are kept in the owner's private archive.
-The measurements stay in [`docs/measurements/tracked-pages.md`](https://github.com/ranvier-org/Ranvier.Science/blob/main/docs/measurements/tracked-pages.md)
-and the findings report, [`docs/FINDINGS.md`](https://github.com/ranvier-org/Ranvier.Science/blob/main/docs/FINDINGS.md).
+The measurements stay in [`docs/measurements/tracked-pages.md`](https://github.com/ranvier-org/Ranvier.Science.NET/blob/main/docs/measurements/tracked-pages.md)
+and the findings report, [`docs/FINDINGS.md`](https://github.com/ranvier-org/Ranvier.Science.NET/blob/main/docs/FINDINGS.md).
 
 ## Benchmarks
 
@@ -158,15 +158,15 @@ Run from the repository root, in Release.
 
 ## Records
 
-- [`docs/FINDINGS.md`](https://github.com/ranvier-org/Ranvier.Science/blob/main/docs/FINDINGS.md): the findings of the slice: the answers to its five questions, the core
+- [`docs/FINDINGS.md`](https://github.com/ranvier-org/Ranvier.Science.NET/blob/main/docs/FINDINGS.md): the findings of the slice: the answers to its five questions, the core
   proposals, the interfaces to change before widening, and what to widen first.
-- [`docs/GUIDE.md`](https://github.com/ranvier-org/Ranvier.Science/blob/main/docs/GUIDE.md): the guide, twelve tasks each
+- [`docs/GUIDE.md`](https://github.com/ranvier-org/Ranvier.Science.NET/blob/main/docs/GUIDE.md): the guide, twelve tasks each
   with a snippet that is the text of a test running on both targets.
-- [`docs/measurements/accuracy.md`](https://github.com/ranvier-org/Ranvier.Science/blob/main/docs/measurements/accuracy.md):
+- [`docs/measurements/accuracy.md`](https://github.com/ranvier-org/Ranvier.Science.NET/blob/main/docs/measurements/accuracy.md):
   each approximating kernel with the bound its tests pin and the reference's source.
-- [`docs/PROBES.md`](https://github.com/ranvier-org/Ranvier.Science/blob/main/docs/PROBES.md): what each probe ran and what it showed.
-- [`docs/measurements/node-cost.md`](https://github.com/ranvier-org/Ranvier.Science/blob/main/docs/measurements/node-cost.md): the node-cost measurements.
-- [`docs/measurements/aggregates.md`](https://github.com/ranvier-org/Ranvier.Science/blob/main/docs/measurements/aggregates.md): the aggregate and key-scaling measurements.
+- [`docs/PROBES.md`](https://github.com/ranvier-org/Ranvier.Science.NET/blob/main/docs/PROBES.md): what each probe ran and what it showed.
+- [`docs/measurements/node-cost.md`](https://github.com/ranvier-org/Ranvier.Science.NET/blob/main/docs/measurements/node-cost.md): the node-cost measurements.
+- [`docs/measurements/aggregates.md`](https://github.com/ranvier-org/Ranvier.Science.NET/blob/main/docs/measurements/aggregates.md): the aggregate and key-scaling measurements.
 
 Figures in those files carry a label (measured here, from documentation, or general knowledge), and a statement about
 the app that the slice has not checked is labelled an assumption; read the label before comparing two figures.

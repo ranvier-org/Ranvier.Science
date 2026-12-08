@@ -4,7 +4,7 @@ The slice built, in this repository, a library of units, quantities, a float pol
 `Run`; a sequential monitor page for a native window and a browser (`examples/Monitor`); and two AstroShowcase pages
 ported onto tracked quantities in a versioned copy of the app (`examples/AstroTracked`). It was built to answer five
 questions, Q1 to Q5, of its design (`Ranvier/docs/superpowers/specs/2026-11-19-science-vertical-slice-design.md`, §1).
-This report gives the answers and what follows from them, as the design's §10 asks. The design documents and the plans cited below were merged into the core repository on 2026-11-20 ([ranvier-org/Ranvier#381](https://github.com/ranvier-org/Ranvier/pull/381)); a path that starts `Ranvier/docs/superpowers` names a file [in that commit](https://github.com/ranvier-org/Ranvier/tree/7781bf7/docs/superpowers).
+This report gives the answers and what follows from them, as the design's §10 asks. The design documents and the plans cited below were merged into the core repository on 2026-11-20 ([ranvier-org/Ranvier.NET#381](https://github.com/ranvier-org/Ranvier.NET/pull/381)); a path that starts `Ranvier/docs/superpowers` names a file [in that commit](https://github.com/ranvier-org/Ranvier.NET/tree/7781bf7/docs/superpowers).
 
 The AstroTracked sources were removed on 2026-11-20 at the owner's request, and the repository's history was rewritten without them before it was made public. Every citation of `examples/AstroTracked` in this file, and every commit id it cites after `3659fd8`, refers to the history before that rewrite, which the owner keeps in a private archive.
 
@@ -555,7 +555,7 @@ that file reads them.
    `AstroShowcase` has no version control (the design, §4). The copy takes no fixes from the others, and `COPY.sha256`
    records each copied file's hash, which shows any drift (`examples/AstroTracked/COPY.md`).
 4. **Whether `Ranvier.Science` becomes an organisation repository**, and its name (the design, §5). At release it is the
-   repository `ranvier-org/Ranvier.Science` on GitHub, created private on 2026-11-20 for the 0.1.0 release. On the
+   repository `ranvier-org/Ranvier.Science.NET` on GitHub, created private on 2026-11-20 for the 0.1.0 release. On the
    owner's decision, `examples/AstroTracked`, a full copy of the unpublished AstroShowcase app, was removed and the
    history rewritten without it before the repository was made public on 2026-11-20; the history before the rewrite is
    kept in a private archive.
